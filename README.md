@@ -15,3 +15,5 @@ h5py
 spectral
 einops
 tqdm
+## Methodology
+![Roof Top Material Identification ](123.png)
