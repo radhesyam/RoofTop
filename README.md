@@ -1,4 +1,4 @@
-## Language Driven Integrated Spectral Spatial Mamba for Roof Top Material Identification Using Hyperspectral Remote Sensing Image Classification.
+#Language Driven Integrated Spectral Spatial Mamba for Roof Top Material Identification Using Hyperspectral Remote Sensing Image Classification.
 ## Description
 This notebook implements a Language-Driven Integrated Spectral-Spatial Mamba model for rooftop material and land cover classification from hyperspectral images. A dual-branch embedding extracts spectral and spatial information, which separate Mamba blocks then model and a gated fusion module combines into 512-dimensional visual features. These features are matched with CLIP text embeddings of attribute-based class descriptions, and each pixel is assigned to the most similar class. The outputs are classification maps, per-class accuracy, Overall Accuracy (OA), Average Accuracy (AA) and the Kappa coefficient.
 ## How to Use
